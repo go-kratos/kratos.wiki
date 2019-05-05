@@ -4,7 +4,7 @@
 kratos new --proto kratos-demo
 ```
 
-查看proto文件：
+查看 `kratos-demo/api/api.proto` 文件：
 ```protobuf
 service Demo {
 	rpc SayHello (HelloReq) returns (.google.protobuf.Empty); // gRPC Method
@@ -23,7 +23,7 @@ message HelloResp {
     string Content = 1 [(gogoproto.jsontag) = 'content'];
 }
 ```
-对应源文件为：`api.pb.go/api.bm.go/api.swagger.json`
+该 `api.proto` 文件，对应生成的源文件为：`api.pb.go/api.bm.go/api.swagger.json`
 
 可直接运行该项目：
 ```shell
