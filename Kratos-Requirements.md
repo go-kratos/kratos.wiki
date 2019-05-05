@@ -11,6 +11,7 @@
 // MacOS
 brew install go
 vim ~/.bashrc
+export GO111MODULE=on
 export GOPATH=~/gopath
 
 // Linux
@@ -25,10 +26,12 @@ export PATH=$PATH:$GOROOT/bin
 
 // Windows
 下载：https://dl.google.com/go/go1.12.4.windows-amd64.msi
-添加环境变量：GOPATH=D:\\gopath
+添加环境变量：
+set GO111MODULE=on
+set GOPATH=D:\\gopath
 ```
 
-**安装Protobuf编译器**
+**安装 protobuf compiler**
 ```shell
 // Mac
 brew install protobuf
@@ -45,17 +48,18 @@ export PATH=$PATH:$PROTOBUF/bin
 
 // Windows
 下载：https://github.com/protocolbuffers/protobuf/releases/download/v3.7.1/protoc-3.7.1-win64.zip
-解压到：C:\\protobuf
-添加环境变量：PATH=;C:\\protobuf\bin
+解压文件到：C:\\protobuf
+添加环境变量：
+set PATH=%PATH%;C:\\protobuf\bin
 ```
 
-**安装Go Protobuf生成工具**
+**安装 go protobuf generator**
 ```shell
 go get github.com/gogo/protobuf/protoc-gen-gogofast
 kratos tool protoc api.proto
 ```
 
-**安装Swagger文档工具**
+**安装 swagger docs tool**
 ```shell
 go get github.com/go-swagger/go-swagger/tree/master/cmd/swagger
 swagger serve api/api.swager.json
