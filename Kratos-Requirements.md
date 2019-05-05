@@ -59,7 +59,7 @@ go get github.com/gogo/protobuf/protoc-gen-gogofast
 kratos tool protoc api.proto
 ```
 
-**安装 swagger docs tool**
+**安装 swagger doc tool**
 ```shell
 go get github.com/go-swagger/go-swagger/tree/master/cmd/swagger
 swagger serve api/api.swager.json
