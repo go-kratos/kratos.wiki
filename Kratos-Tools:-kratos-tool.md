@@ -19,5 +19,5 @@ kratos(已安装): Kratos工具集本体 Author(kratos) [2019/04/02]
 
 目前已经集成的工具有：
 * `kratos`为本体工具，只用于安装更新使用；
-* `protoc`用于快速生成gRPC、HTTP、Swagger文件，但是Windows，Linux需要用户先自己手动安装 [protobuf compiler](https://github.com/bilibili/kratos/wiki/Kratos-Requirements) 工具。
+* `protoc`用于快速生成gRPC、HTTP、Swagger文件，该命令Windows，Linux用户需要手动安装 [protobuf compiler](https://github.com/bilibili/kratos/wiki/Kratos-Requirements) 工具。
 * `swagger`用于显示自动生成的HTTP API接口文档，通过 `kratos tool swagger serve api/api.swagger.json` 可以查看文档。
