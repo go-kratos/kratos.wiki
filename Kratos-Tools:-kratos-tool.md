@@ -15,8 +15,7 @@ kratos(已安装): Kratos工具集本体 Author(kratos) [2019/04/02]
 
 详细文档： https://github.com/bilibili/kratos/wiki/Kratos-Tools
 ```
-
-***小小说明：如未安装工具，第一次运行也可自动安装，不需要特别执行install***
+> 小小说明：如未安装工具，第一次运行也可自动安装，不需要特别执行install
 
 目前已经集成的工具有：
 * `kratos`为本体工具，只用于安装更新使用；
