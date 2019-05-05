@@ -31,8 +31,7 @@ cd kratos-demo
 kratos run
 ```
 
-打开浏览器访问：  
-http://localhost:8000/kratos-demo/say_hello?name=kratos
+打开浏览器访问：http://localhost:8000/kratos-demo/say_hello?name=kratos
 ```
 {
   code: 0,
