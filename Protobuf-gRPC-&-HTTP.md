@@ -43,4 +43,4 @@ kratos run
 }
 ```
 
-这时候你会发现，在proto里面定义的HTTP API已经生效了~
+这时候会发现，在proto里面定义的HTTP API已经生效了~
