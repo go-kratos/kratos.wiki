@@ -1,7 +1,7 @@
 ## Requirements
 * [Golang](https://golang.org/dl/)
 * [Protobuf Compiler](https://github.com/google/protobuf)
-* [Go Protobuf](https://github.com/gogo/protobuf)
+* [Go Protobuf Generator](https://github.com/gogo/protobuf)
 * [Swagger Docs](https://github.com/go-swagger/go-swagger)
 
 ## Installation
