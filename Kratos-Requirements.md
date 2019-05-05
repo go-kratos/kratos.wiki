@@ -28,7 +28,7 @@ export PATH=$PATH:$GOROOT/bin
 添加环境变量：GOPATH=D:\\gopath
 ```
 
-**安装Protobuf**
+**安装Protobuf编译器**
 ```shell
 // Mac
 brew install protobuf
@@ -49,13 +49,13 @@ export PATH=$PATH:$PROTOBUF/bin
 添加环境变量：PATH=;C:\\protobuf\bin
 ```
 
-**Go Protobuf**
+**安装Go Protobuf生成工具**
 ```shell
 go get github.com/gogo/protobuf/protoc-gen-gogofast
 kratos tool protoc api.proto
 ```
 
-**Swagger**
+**安装Swagger文档工具**
 ```shell
 go get github.com/go-swagger/go-swagger/tree/master/cmd/swagger
 swagger serve api/api.swager.json
