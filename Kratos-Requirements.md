@@ -52,7 +52,7 @@ export PATH=$PATH:$PROTOBUF/bin
 **Go Protobuf**
 ```shell
 go get github.com/gogo/protobuf/protoc-gen-gogofast
-protoc -I$GOPATH/src:$KRATOS_HOME/tool/protobuf/pkg/extensions:$KRATOS_DEMO/api --gogofast_out=plugins=grpc:$KRATOS_DEMO/api api.proto
+kratos tool protoc api.proto
 ```
 
 **Swagger**
