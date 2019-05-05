@@ -25,7 +25,7 @@ export PATH=$PATH:$GOROOT/bin
 
 // Windows
 下载：https://dl.google.com/go/go1.12.4.windows-amd64.msi
-添加环境变量：GOPATH
+添加环境变量：GOPATH=D:\\gopath
 ```
 
 **安装Protobuf**
@@ -46,7 +46,7 @@ export PATH=$PATH:$PROTOBUF/bin
 // Windows
 下载：https://github.com/protocolbuffers/protobuf/releases/download/v3.7.1/protoc-3.7.1-win64.zip
 解压到：C:\\protobuf
-添加PATH环境变量：C:\\protobuf\bin
+添加环境变量：PATH=;C:\\protobuf\bin
 ```
 
 **Go Protobuf**
