@@ -7,9 +7,10 @@
 * HTTP框架: Blademaster(bm)
 * gRPC框架: Warden(wd)
 * Dapper Trace: gRPC/HTTP/MySQL/Redis/Memcached
-* Log SDK: Local File/Remote Agent
+* Log SDK: Log-Agent
 * Cache SDK: Redis/Memcached
 * Database SDK: MySQL/HBase/TiDB
 * Kratos tool: 快速生成项目、Protobuf文件代码生成gRPC、HTTP、swagger文档生成等
 
+# 
 > 名字来源于:《战神》游戏以希腊神话为背景，讲述由凡人成为战神的奎托斯（Kratos）成为战神并展开弑神屠杀的冒险历程。
