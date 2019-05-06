@@ -12,7 +12,7 @@ kratos tool protoc --swagger api.proto
 ```
 执行对应生成 `api.pb.go/api.bm.go/api.swagger.json` 源文档。
 
-> 该工具在Windows/Linux下运行，需提前安装好 [Protobuf Compiler](https://github.com/bilibili/kratos/wiki/Kratos-Requirements) 工具
+> 该工具在Windows/Linux下运行，需提前安装好 [protobuf compiler](https://github.com/bilibili/kratos/wiki/Kratos-Requirements) 工具
 
 该工具实际是一段`shell`脚本，其中自动将`protoc`命令进行了拼接，识别了需要的`*.proto`文件和当前目录下的`proto`文件，最终会拼接为如下命令进行执行：
 
