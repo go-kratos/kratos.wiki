@@ -23,7 +23,12 @@ message HelloResp {
     string Content = 1 [(gogoproto.jsontag) = 'content'];
 }
 ```
-该 `api.proto` 文件，对应生成的源文件为：`api.pb.go/api.bm.go/api.swagger.json`
+该 `api.proto` 文件，对应生成的源文件为：`api.pb.go/api.bm.go/api.swagger.json`  
+然后，在`internal/server/http/http.go`和`internal/server/http/server.go`会看到注册server：
+```
+pb.RegisterDemoBMServer()
+pb.RegisterDemoServer()
+```
 
 可直接运行该项目：
 ```shell
